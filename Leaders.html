@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Leaders</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Zilla+Slab:wght@600;700&display=swap">
   <style>
     body {
       margin: 0;
@@ -13,7 +14,7 @@
     .leaders-section {
       width: 100%;
       box-sizing: border-box;
-      font-family: Arial, sans-serif;
+      font-family: 'Roboto', Helvetica, Arial, sans-serif;
       padding: 32px 48px;
     }
 
@@ -27,12 +28,13 @@
     }
 
     .leaders-group h2 {
-      font-family: "Lucida Handwriting";
-      font-size: 1.6em;
-      font-weight: normal;
+      font-family: 'Zilla Slab', Georgia, serif;
+      font-size: 1.75em;
+      font-weight: 700;
+      letter-spacing: 0.01em;
       text-align: center;
-      margin: 0 0 20px;
-      color: #1a1a1a;
+      margin: 0 0 22px;
+      color: #0A5F3E;
     }
 
     .leaders-cards {
@@ -45,6 +47,11 @@
     .leader-card {
       width: 150px;
       text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .leader-card:hover {
+      transform: translateY(-4px);
     }
 
     .leader-card img {
@@ -53,13 +60,18 @@
       border-radius: 50%;
       object-fit: cover;
       display: block;
-      margin: 0 auto 10px;
+      margin: 0 auto 12px;
+      transition: box-shadow 0.2s;
+    }
+
+    .leader-card:hover img {
+      box-shadow: 0 0 0 3px #fff, 0 0 0 5px #0A5F3E, 0 6px 14px rgba(0, 0, 0, 0.18);
     }
 
     .leader-name {
       display: block;
-      font-family: "Lucida Handwriting";
       font-size: 15px;
+      font-weight: bold;
       color: #1a1a1a;
       margin-bottom: 4px;
     }
